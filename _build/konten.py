@@ -1,5 +1,6 @@
+from xlsxwriter.utility import xl_col_to_name as cn
 exec(open('k0.py').read())
-for f in ['k1','k2','k3','k4','k5','k6','k7','k8','k9','k10']: exec(open(f+'.py').read())
+for f in ['k1','k2','k3','k4','k5','k6','k7','k8','k9','k10','k11']: exec(open(f+'.py').read())
 K={'kode':'pdk-eas','merek':'Panduan EAS PDK','babak':[
  {'judul':'Mulai di sini','nomor':'','langkah':B0},
  {'judul':'1. Regresi logistik multinomial','nomor':'1','langkah':B1},

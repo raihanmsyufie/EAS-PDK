@@ -26,7 +26,7 @@ B0.append({'id':'peta','judul':'EAS PDK, dari model multinomial dan ordinal samp
    'Hasil yang dipakai langkah berikutnya ditampilkan lagi di kartu <b>Bawaan</b>, jadi tidak perlu pindah halaman untuk mencari angka.',
    'Data latihan bisa disalin dengan satu tombol di langkah <b>Data latihan dan template</b>, dan template Excel bisa diunduh di sana juga.']),'catat'),
   tab(['Sheet','Isi','Dipakai di'],[
-   ['Evaluasi','Tempel Y dan EST1 sampai EST3. Keluar confusion matrix, metrik per kategori, macro, weighted, micro, log loss, AUC lengkap, tabel threshold 0,1 sampai 0,9 tiap kategori, blok macro, dan grafik ROC','Babak 3'],
+   ['K2, K3, K4, K5','Satu sheet per jumlah kategori Y. Tempel Y dan EST, keluar confusion matrix, metrik per kategori, macro, weighted, micro, log loss, AUC lengkap, tabel threshold 0,1 sampai 0,9 tiap kategori, blok macro, grafik ROC, dan kalimat interpretasi otomatis','Babak 3'],
    ['Prediksi Multinom','Isi B tiap logit dan nilai X. Keluar η, peluang tiap kategori, dan prediksi','Langkah 1.9'],
    ['Prediksi Ordinal','Isi θ, B, dan nilai X. Keluar peluang kumulatif, peluang tiap kategori, dan prediksi','Langkah 2.9'],
    ['Biner','Isi TP, FN, FP, TN. Keluar semua metrik 2×2','Babak 4']],kiri=[1],judul='Rencana buku kerja (template Excel)'),
@@ -38,7 +38,7 @@ B0.append({'id':'peta','judul':'EAS PDK, dari model multinomial dan ordinal samp
 B0.append({'id':'data','judul':'Data latihan dan template','meta':'Salin, tempel, simpan, impor ke SPSS',
  'kenapa':"<p>Semua angka di halaman ini berasal dari dua data berikut. <span class=\"mark\">Data disalin sekali, disimpan sebagai file Excel, lalu dibuka di SPSS</span>, supaya hasil klik-klikan di laptop bisa langsung dicocokkan dengan angka di tiap langkah.</p>",
  'blok':[
-  {'t':'unduh','judul':'Template Excel EAS','html':"<p class='j'>Satu file berisi sheet Evaluasi, Prediksi Multinom, Prediksi Ordinal, dan Biner. Isinya contoh data pengiriman yang sudah terhitung. Untuk soal baru, cukup hapus kolom B sampai E di sheet Evaluasi lalu tempel Y dan EST dari SPSS.</p>",'href':'Template%20EAS%20PDK.xlsx','label':'Unduh Template EAS PDK.xlsx','nama':'Template EAS PDK.xlsx'},
+  {'t':'unduh','judul':'Template Excel EAS','html':"<p class='j'>Satu file berisi sheet K3, Prediksi Multinom, Prediksi Ordinal, dan Biner. Isinya contoh data pengiriman yang sudah terhitung. Untuk soal baru, cukup hapus kolom B sampai E di sheet K3 lalu tempel Y dan EST dari SPSS.</p>",'href':'Template%20EAS%20PDK.xlsx','label':'Unduh Template EAS PDK.xlsx','nama':'Template EAS PDK.xlsx'},
   {'t':'salin','id':'d-moda','judul':'Data 1 · moda pengiriman (450 baris, multinomial)','ket':'Kode Y_Moda 0 Kereta, 1 Kapal, 2 Truk. X2 0 Mudah Rusak, 1 Curah, 2 Umum. X3 0 Mendesak, 1 Reguler. X4 0 Menengah, 1 Besar, 2 Kecil.','head':['Y_Moda','X1_Jarak_km','X2_Jenis_Barang','X3_Urgensi','X4_Ukuran_Perusahaan'],'rows':rows_moda},
   {'t':'salin','id':'d-kirim','judul':'Data 2 · ketepatan waktu pengiriman (200 baris, ordinal)','ket':'Kode Y 1 Lambat, 2 Normal, 3 Cepat. X3 0 Reguler, 1 Express.','head':['Y','X1','X2','X3'],'rows':rows_kirim},
   dialog('Import Data dari Excel','File > Import Data > Excel',[

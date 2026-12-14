@@ -303,3 +303,7 @@ tr.celah-t td { text-align: center; color: var(--mu); font-style: italic; }
 @media (max-width: 760px) { .saklar .sk { font-size: 0; } .saklar .sk input { margin: 0; } .saklar .sk::after { content: "Rumus"; font-size: 14px; } }
 .rumus { overflow-x: auto; overflow-y: hidden; padding-bottom: 4px; }
 .unduh-k a.tbl { text-decoration: none; }
+.kartu.baca { border-left: 4px solid var(--ac); }
+.kartu.baca td { vertical-align: top; }
+.kartu.baca td:first-child { font-weight: 600; white-space: nowrap; }
+@media (max-width: 760px) { .kartu.baca td:first-child { white-space: normal; } }

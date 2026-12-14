@@ -48,7 +48,7 @@ B7=[{'id':'kilat','judul':'Jalur kilat saat ujian','meta':'Urutan kerja minimal,
    ['4b','Ordinal','Regression > Ordinal, Output centang parallel lines dan Save','Model Fitting, Parameter Estimates, Goodness-of-Fit, Pseudo R², Parallel Lines','Template'],
    ['5','Model terbaik','Ulangi tanpa prediktor tidak signifikan','Tabel model akhir','Lembar jawaban'],
    ['6','OR dan prediksi','Excel, sheet Prediksi Multinom atau Ordinal','Exp(B), peluang, kategori','Lembar jawaban'],
-   ['7','Evaluasi','Tempel Y + EST ke sheet Evaluasi','Confusion matrix, metrik, threshold, AUC','Lembar jawaban'],
+   ['7','Evaluasi','Tempel Y + EST ke sheet K sesuai jumlah kategori','Confusion matrix, metrik, threshold, AUC','Lembar jawaban'],
    ['8','Cek AUC','Analyze > Classify > ROC Curve per kategori','Area','Cocokkan dengan template']],kiri=[1,2,3],judul='Urutan kerja'),
   tab(['Angka kunci','Moda (multinomial)','Pengiriman (ordinal)'],[
    ['n dan distribusi Y','450 · 158/177/115','200 · 62/75/63'],['G model akhir',f"{a(MN['spss']['G'])}, df 8",f"{a(OR['G'])}, df 3"],['Prediktor dibuang','X4 (LR Sig. 0,609)','Tidak ada'],
